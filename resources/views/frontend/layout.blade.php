@@ -168,13 +168,11 @@
 
                   <div class="dropdown-menu dropdown-menu-right">
 
-                    @can('view-dashboard')
-                    <a class="dropdown-item" href="{{ route('dashboard') }}">
+
+                    <a class="dropdown-item" href="{{ url('/dashboard') }}">
                       Dashboard
                     </a>
-                    @endcan
 
-                    <!-- -->
 
                     <form method="POST" action="{{ route('logout') }}">
                       @csrf
