@@ -53,7 +53,7 @@
                     <div class="icheck-primary">
                         <input type="checkbox" id="remember" name="remember" style="transform: scale(1.1);">
                         <label for="remember" style="color: white; font-weight: 400;">
-                            {{ __('Remember Me') }}
+                            {{ __('Remember M2e') }}
                         </label>
                     </div>
                 </div>
