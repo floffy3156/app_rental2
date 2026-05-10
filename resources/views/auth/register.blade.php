@@ -55,7 +55,7 @@
             <div class="input-group mb-3">
                 <input type="password" name="password_confirmation"
                        class="form-control @error('password_confirmation') is-invalid @enderror"
-                       placeholder="{{ __('Confirm Password') }}" required autocomplete="new-password">
+                       placeholder="{{ __('Confirm Passwordddddd') }}" required autocomplete="new-password">
                 <div class="input-group-append">
                     <div class="input-group-text">
                         <span class="fas fa-lock"></span>
@@ -72,3 +72,4 @@
         </form>
     </div>
 @endsection
+
